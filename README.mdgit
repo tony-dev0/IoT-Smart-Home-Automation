@@ -1,0 +1,1 @@
+"# IoT-Smart-Home-Automation"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin git@github.com:tony-dev0/IoT-Smart-Home-Automation.gitgit push -u origin main
